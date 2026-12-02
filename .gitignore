@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+*.jsonl
+*.zip
+.env
+.env.*
+*.key
+.tmp/
+eval_runs/
+*.secret
